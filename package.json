@@ -40,6 +40,7 @@
     "node": ">=18"
   },
   "scripts": {
+    "lint:fast": "eslint . --cache --cache-strategy content --cache-location node_modules/.cache/eslint",
     "lint": "eslint .",
     "typecheck": "tsc -p tsconfig.json",
     "check:changelog": "node scripts/check-changelog.mjs",
